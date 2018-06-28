@@ -53,7 +53,7 @@ Check if each soluton meets our target features and actions needed:
 | --------------------------------------------------- | ------------------------------- | ----------------------------- | ------------------------------------------------------------ |
 | **Properties**                                      |                                 |                               |                                                              |
 | Only need to config the setting once when init      | O (if it is globally installed) | O                             | O                                                            |
-| Deploy all projects with the latest deployment tool | O (if it is globally installed) | O                             | X, need to update the project manually after template updated |
+| Deploy all projects with the latest deployment tool | O (if it is globally installed) | O                             | X (need to update the project manually after scripts updated) |
 | Take a config file or send arguments through cli    | O                               | O                             | O                                                            |
 | **The actions we need**                             |                                 |                               |                                                              |
 | Deploy with options                                 | O                               | O                             | O                                                            |
