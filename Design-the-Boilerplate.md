@@ -52,8 +52,8 @@ Check if each soluton meets our target features and actions needed:
 |                                                     | independent package             | handle at the top of projects | separate projects into branches (save the tools in template branch) |
 | --------------------------------------------------- | ------------------------------- | ----------------------------- | ------------------------------------------------------------ |
 | **Properties**                                      |                                 |                               |                                                              |
-| Only need to config the setting once when init      | O (if it is globally installed) | O                             | X, need to update the project manually after template updated |
-| Deploy all projects with the latest deployment tool | O (if it is globally installed) | O                             | X, as above                                                  |
+| Only need to config the setting once when init      | O (if it is globally installed) | O                             | O                                                            |
+| Deploy all projects with the latest deployment tool | O (if it is globally installed) | O                             | X, need to update the project manually after template updated |
 | Take a config file or send arguments through cli    | O                               | O                             | O                                                            |
 | **The actions we need**                             |                                 |                               |                                                              |
 | Deploy with options                                 | O                               | O                             | O                                                            |
@@ -64,4 +64,3 @@ Conclusion:
 1. For **environment template**, only `separate projects into branches` can help us "update the old project with new template" with simple `git merge`.
 2. But if we save **deployment tools** in the template branch, we need to update the project manually after template updated. So we have to abstract deployment tools out of the project.
 3. We can use "globally installed package" or make a new repo that handle the deployment of its subfolder. But former is much more flexible (no need to place the folder to be uploaded under the handler).
-
